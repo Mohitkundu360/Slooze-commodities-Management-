@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/22kun/slooze-commodities-management/src/app/providers.tsx"],"sourcesContent":["\"use client\";\r\n\r\nimport { QueryClient, QueryClientProvider } from \"@tanstack/react-query\";\r\nimport { ReactNode, useState } from \"react\";\r\n\r\nexport default function Providers({ children }: { children: ReactNode }) {\r\n  const [client] = useState(() => new QueryClient());\r\n  return <QueryClientProvider client={client}>{children}</QueryClientProvider>;\r\n}"],"names":[],"mappings":";;;;AAEA;AAAA;AACA;;;AAHA;;;AAKe,SAAS,UAAU,KAAqC;QAArC,EAAE,QAAQ,EAA2B,GAArC;;IAChC,MAAM,CAAC,OAAO,GAAG,CAAA,GAAA,6JAAA,CAAA,WAAQ,AAAD;8BAAE,IAAM,IAAI,gLAAA,CAAA,cAAW;;IAC/C,qBAAO,6LAAC,yLAAA,CAAA,sBAAmB;QAAC,QAAQ;kBAAS;;;;;;AAC/C;GAHwB;KAAA","debugId":null}}]
+}
